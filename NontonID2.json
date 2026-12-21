@@ -1,0 +1,9 @@
+{
+  "name": "NonntonID 2",
+  "description": "🇮🇩 Indo Repo",
+  "manifestVersion": 1,
+  "iconUrl": "https://i.ibb.co.com/Sw4JBNP9/20261125-161902.png",
+  "pluginLists": [
+    "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/plugins.json"
+  ]
+}
