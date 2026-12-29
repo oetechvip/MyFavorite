@@ -1,0 +1,9 @@
+{
+  "name": "OE Stream IDN3",
+  "description": "🇮🇩 Indonesia Repo",
+  "manifestVersion": 1,
+  "iconUrl": "https://i.ibb.co.com/DH1h9BWf/20261229-134437.jpg",
+  "pluginLists": [
+    "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/plugins.json"
+  ]
+}
