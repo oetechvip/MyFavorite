@@ -1,0 +1,9 @@
+{
+  "name": "OE Stream 18+",
+  "description": "🔞 Film Okep",
+  "manifestVersion": 1,
+  "iconUrl": "https://i.ibb.co.com/JRD6CBmk/20261229-140123.png",
+  "pluginLists": [
+    "https://raw.githubusercontent.com/troublescope/PagerPlugin/main/repo-nsfw.json"
+  ]
+}

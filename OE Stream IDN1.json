@@ -1,0 +1,9 @@
+{
+  "name": "OE Stream IDN1",
+  "description": "🇮🇩 Indonesia Repo",
+  "iconUrl": "https://i.ibb.co.com/DH1h9BWf/20261229-134437.jpg",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/plugins.json"
+  ]
+}
