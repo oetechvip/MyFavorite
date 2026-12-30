@@ -1,0 +1,9 @@
+{
+  "name": "StreamX 3",
+  "description": "🇮🇩 Indonesia Repo",
+  "manifestVersion": 1,
+  "iconUrl": "https://i.ibb.co.com/5h7p5zXx/20261229-152527.png",
+  "pluginLists": [
+    "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/plugins.json"
+  ]
+}

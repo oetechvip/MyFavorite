@@ -1,0 +1,9 @@
+{
+  "name": "StreamX 5",
+  "description": "🌍 Universal Repo",
+  "manifestVersion": 1,
+  "iconUrl": "https://i.ibb.co.com/7Jv46DBZ/20261230-082438.jpg",
+  "pluginLists": [
+    "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/plugins.json"
+  ]
+}
