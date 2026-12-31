@@ -1,0 +1,9 @@
+{
+  "name": "streamXpremium",
+  "description": "💎 Premium Repository",
+  "iconUrl": "https://i.ibb.co.com/Y4HYbNv5/20261231-203003.png",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/7Escanor/StreamPulse/builds/plugins.json"
+  ]
+}
