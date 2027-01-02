@@ -1,8 +1,8 @@
 {
-  "name": "OE Stream IDN4",
-  "description": "🇮🇩 Indonesia Repo",
+  "name": "OE Stream 4",
+  "description": "🔒 Dikunci",
   "manifestVersion": 1,
-  "iconUrl": "https://i.ibb.co.com/5h7p5zXx/20261229-152527.png",
+  "iconUrl": "https://i.ibb.co.com/Cy78QLN/20270102-185731.png",
   "pluginLists": [
     "https://raw.githubusercontent.com/asop-linu/csrepo/builds/plugins.json"
   ]
