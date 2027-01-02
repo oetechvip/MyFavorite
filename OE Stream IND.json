@@ -1,8 +1,8 @@
 {
-  "name": "OE Stream (UPDATE)",
-  "description": "🚀 By Modder",
+  "name": "OE Stream Custom",
+  "description": "🌎 Multiple",
   "manifestVersion": 1,
-  "iconUrl": "https://i.ibb.co.com/Txb7r70z/20261229-134336.png",
+  "iconUrl": "https://i.ibb.co.com/HpDFq8Qx/20270102-185441.png",
   "pluginLists": [
     "https://raw.githubusercontent.com/troublescope/PagerPlugin/builds/plugins.json"
   ]
