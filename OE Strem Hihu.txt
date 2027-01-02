@@ -9,3 +9,12 @@ https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/plugins.json
 
 OE Stream 4:
 https://raw.githubusercontent.com/asop-linu/csrepo/builds/plugins.json
+
+PagerOne:
+https://raw.githubusercontent.com/troublescope/PagerPlugin/builds/plugins.json
+
+Phisher:
+https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/plugins.json
+
+FlixVerse:
+https://raw.githubusercontent.com/senkuboy0-cyber/FlixVerse/refs/heads/builds/plugins.json
