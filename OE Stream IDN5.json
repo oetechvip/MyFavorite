@@ -1,0 +1,9 @@
+{
+  "name": "OE Stream 5",
+  "description": "🚫 Anti Donasi",
+  "manifestVersion": 1,
+  "iconUrl": "https://i.ibb.co.com/gLq5SYS2/20270102-185908.png",
+  "pluginLists": [
+    "https://raw.githubusercontent.com/raunak51299/cloudstream-donation-blocker/main/plugins.json"
+  ]
+}

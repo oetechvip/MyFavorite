@@ -1,0 +1,11 @@
+OE Stream 1:
+https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/plugins.json
+
+OE Stream 2:
+https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/plugins.json
+
+OE Stream 3:
+https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/plugins.json
+
+OE Stream 4:
+https://raw.githubusercontent.com/asop-linu/csrepo/builds/plugins.json
