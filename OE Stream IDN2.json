@@ -1,8 +1,8 @@
 {
-  "name": "OE Stream IDN2",
-  "description": "🇮🇩 Indonesia Repo",
+  "name": "OE Stream 2",
+  "description": "🇮🇩 Indonesia",
   "manifestVersion": 1,
-  "iconUrl": "https://i.ibb.co.com/5h7p5zXx/20261229-152527.png",
+  "iconUrl": "https://i.ibb.co.com/zVrRs0mk/20270102-185600.png",
   "pluginLists": [
     "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/plugins.json"
   ]
